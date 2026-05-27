@@ -33,3 +33,5 @@ Desktop.ini
 .claude/todos/
 # Project-level settings that vary per-developer
 .claude/settings.local.json
+
+.cache/

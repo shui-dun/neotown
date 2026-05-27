@@ -1,0 +1,20 @@
+CompileFlags:
+  Add:
+    - "-Wno-unknown-attributes"
+    - "-Wno-unused-parameter"
+    - "-Wno-microsoft-template"
+    - "-Wno-microsoft-exception-spec"
+    - "-Wno-ignored-attributes"
+    - "-DNOMINMAX"
+
+Diagnostics:
+  Suppress:
+    - "drv_unknown_argument"
+    - "pp_hash_error"
+    - "pp_including_mainfile_in_preamble"
+    - "err_pp_include_not_found"
+    - "ovl_no_viable_member_function_in_call"
+  UnusedIncludes: None
+  ClangTidy:
+    Remove:
+      - "*"
