@@ -1,16 +1,40 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls \"C:/Program Files/Epic Games/UE_5.7/Engine/Source/Runtime/Engine/\" | head -15)",
-      "Read(//c/Program Files/Epic Games/UE_5.7/Engine/Source/Runtime/Engine/**)",
-      "Bash(mkdir -p \"c:/Users/shuidun/f/code/neotown/.vscode\")"
+      "Bash(ls \"C:/Program Files/Epic Games/UE_5.7/**\")",
+      "Bash(ls \"c:/Users/shuidun/f/code/neotown/**\")",
+      "Read(//c/Program Files/Epic Games/UE_5.7/Engine/Source/**)",
+      "Read(//c/Users/shuidun/f/code/neotown/**)",
+      "Bash(mkdir -p \"c:/Users/shuidun/f/code/neotown/**\")",
+      "Bash(& \"C:/Program Files/Epic Games/UE_5.7/Engine/Build/BatchFiles/Build.bat\" *)"
     ],
     "defaultMode": "auto",
     "additionalDirectories": [
       "C:\\Users\\shuidun\\.claude",
       "C:\\Users\\shuidun\\Desktop",
-      "c:\\Users\\shuidun\\f\\code\\neotown"
+      "c:\\Users\\shuidun\\f\\code\\neotown",
+      "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
     ]
+  },
+  "agents": {
+    "ue5-cpp-dev": {
+      "description": "UE5 C++ 开发工程师——编写和修改游戏 C++ 代码",
+      "model": "sonnet",
+      "tools": ["Read", "Write", "Edit", "Glob", "Grep", "Bash"],
+      "skills": ["ue5-cpp-standards", "ue5-build"]
+    },
+    "ue5-reviewer": {
+      "description": "UE5 C++ 代码审查员——只读审查，绝不修改文件",
+      "model": "sonnet",
+      "tools": ["Read", "Glob", "Grep"],
+      "skills": ["ue5-code-review", "ue5-cpp-standards"]
+    },
+    "ue5-explorer": {
+      "description": "UE5 代码探索员——快速搜索代码库和引擎 API",
+      "model": "haiku",
+      "tools": ["Read", "Glob", "Grep", "WebSearch"],
+      "skills": ["ue5-cpp-standards"]
+    }
   },
   "hooks": {
     "Notification": [

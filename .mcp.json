@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/mcp.json",
+  "mcpServers": {
+    "unreal-ai-connection": {
+      "command": "py",
+      "args": [
+        "c:\\Users\\shuidun\\f\\code\\neotown\\Plugins\\UnrealClaudeMCP\\bridge\\unreal_ai_connection_bridge.py"
+      ],
+      "env": {}
+    }
+  }
+}
