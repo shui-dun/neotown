@@ -1,7 +1,33 @@
 {
   "permissions": {
-    "allow": [
-      "Bash(git add *)"
+    "defaultMode": "auto",
+    "additionalDirectories": [
+      "C:\\Users\\shuidun\\.claude",
+      "C:\\Users\\shuidun\\Desktop"
+    ]
+  },
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\Windows Balloon.wav').PlaySync();\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -c \"(New-Object Media.SoundPlayer 'C:\\Windows\\Media\\tada.wav').PlaySync();\""
+          }
+        ]
+      }
     ]
   }
 }
