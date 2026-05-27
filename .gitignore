@@ -11,6 +11,9 @@ Saved/
 .vs/
 *.sln
 
+# vscode
+.vscode/
+
 # Rider
 .idea/
 

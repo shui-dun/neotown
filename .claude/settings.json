@@ -1,9 +1,15 @@
 {
   "permissions": {
+    "allow": [
+      "Bash(ls \"C:/Program Files/Epic Games/UE_5.7/Engine/Source/Runtime/Engine/\" | head -15)",
+      "Read(//c/Program Files/Epic Games/UE_5.7/Engine/Source/Runtime/Engine/**)",
+      "Bash(mkdir -p \"c:/Users/shuidun/f/code/neotown/.vscode\")"
+    ],
     "defaultMode": "auto",
     "additionalDirectories": [
       "C:\\Users\\shuidun\\.claude",
-      "C:\\Users\\shuidun\\Desktop"
+      "C:\\Users\\shuidun\\Desktop",
+      "c:\\Users\\shuidun\\f\\code\\neotown"
     ]
   },
   "hooks": {
